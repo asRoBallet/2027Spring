@@ -1,0 +1,22 @@
+Course material and third-party credits
+=======================================
+The terms below apply to the named components. Course exercises, measurements, adaptations and fitted parameters have separate provenance. No endorsement by the original authors, publishers or manufacturers is implied.
+
+
+R00 planar reference
+====================
+An analytical rolling constraint defines this model. Its XML is separate from the released three-roller robot.
+
+
+MiSans Latin by Xiaomi
+======================
+This course uses MiSans Latin VF by Xiaomi. Figures may also use MiSans Latin Bold. The course uses the original font ranges for display. The font files may not be modified or separately redistributed.
+
+https://hyperos.mi.com/font/en/faq/
+https://hyperos.mi.com/font/en/download/
+
+
+Plot typography
+===============
+The plotting setup uses original TrueType ranges for Latin, Greek, punctuation and symbols and registers them with Matplotlib for this session.
+

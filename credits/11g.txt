@@ -1,0 +1,265 @@
+Course material and third-party credits
+=======================================
+The terms below apply to the named components. Course exercises, measurements, adaptations and fitted parameters have separate provenance. No endorsement by the original authors, publishers or manufacturers is implied.
+
+
+asRoBallet dynamics and model assets
+====================================
+Wan et al., asRoBallet, Robotics: Science and Systems, 2026. The course adapts the released robot and Newton model assets to interchangeable supports, sensor mounts and control exercises. The MIT notice below is identical in the two pinned sources.
+
+https://www.roboticsproceedings.org/rss22/p105.html
+https://github.com/asRoBallet/asRoBallet_mujoco/tree/b9830f6362d5331026db4787577030f4b00b87d2
+https://github.com/newton-physics/newton-assets/tree/f8fb7abcbeba2318814a74f3eeb02780ad7925d6/asroballet
+
+
+MIT License
+
+Copyright (c) 2026 asRoBallet
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+Unitree G1 and Dex3-1 geometry
+==============================
+Unitree Robotics, via MuJoCo Menagerie. The course uses complete G1 scenes or selected limbs and hand parts in teaching assemblies. The telescopic G1-D lift has a separate notice.
+
+https://github.com/google-deepmind/mujoco_menagerie/tree/1b86ece576591213e2b666ebf59508454200ca97/unitree_g1
+
+
+Copyright (c) 2016-2023 HangZhou YuShu TECHNOLOGY CO.,LTD. ("Unitree Robotics")
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+* Redistributions of source code must retain the above copyright notice, this
+  list of conditions and the following disclaimer.
+
+* Redistributions in binary form must reproduce the above copyright notice,
+  this list of conditions and the following disclaimer in the documentation
+  and/or other materials provided with the distribution.
+
+* Neither the name of the copyright holder nor the names of its
+  contributors may be used to endorse or promote products derived from
+  this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+
+Galaxea LEMO gripper visuals
+============================
+The G1Z assemblies use the wrist-end and left and right finger visuals from lemo_description. The course couples the jaw commands. The package declaration does not supply the copyright notice needed for redistribution.
+
+https://github.com/userguide-galaxea/robot_descriptions/tree/a19269bcff8c7924dbdf205184f2934f835d60b8/lemo_description
+
+
+Course actor · full-3407-station_keeping
+========================================
+The course used the Wan et al. trainer with seed 3407 for 4,014,080 transitions. Each export contains three matrices and three bias vectors. The maximum recorded action error against the training policy on 500 probes was 0.0.
+Checkpoint SHA-256  f590cb15439ca115ae942c9c04aaddebbd3ea23b42b7ef51427903b4d55f0324
+Actor NPZ SHA-256   e776927e64488f43cde27d5d710aa6170f4fd45a383132674d63fbd44d8222aa
+
+
+Published soft-sensor measurements
+==================================
+Xudong Han, Ning Guo, Ronghan Xu, Fang Wan and Chaoyang Song. Anchoring Morphological Representations Unlocks Latent Proprioception in Soft Robots, Advanced Intelligent Systems, 2500444. © 2025 The Authors, Creative Commons Attribution 4.0 International. The course transcribed and reorganized the six-axis RMSE and R² values from Supporting Figure S3(a–f), preserving printed precision and sign. The source figure and raw traces are excluded.
+
+https://doi.org/10.1002/aisy.202500444
+https://creativecommons.org/licenses/by/4.0/
+
+
+MiSans Latin by Xiaomi
+======================
+This course uses MiSans Latin VF by Xiaomi. Figures may also use MiSans Latin Bold. The course uses the original font ranges for display. The font files may not be modified or separately redistributed.
+
+https://hyperos.mi.com/font/en/faq/
+https://hyperos.mi.com/font/en/download/
+
+
+Plot typography
+===============
+The plotting setup uses original TrueType ranges for Latin, Greek, punctuation and symbols and registers them with Matplotlib for this session.
+
+
+Three.js 0.180.0
+================
+The course uses Three.js scenes and controls for interactive visualization.
+
+https://www.npmjs.com/package/three/v/0.180.0
+
+
+The MIT License
+
+Copyright © 2010-2025 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+
+Head and spine phones
+=====================
+The course refits the original MIT-licensed asRoBallet head and mounts two simulated phones. Phone geometry comes from the asFinger parametric generator. Only the phone assembly is used.
+https://github.com/asEmbodiedAISyst/asFinger/tree/a6f194d2a6b56a87b9059595db68ee07299b475c
+
+MIT License
+
+Copyright (c) 2026 asEmbodiedAISyst
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+asFinger
+========
+
+asFinger is released under the MIT License (see LICENSE), except for the third-party material below,
+which keeps its own licence.
+
+Third-party material in this repository
+---------------------------------------
+
+site/public/arms/franka_fr3.glb
+    Baked from the Franka FR3 model of MuJoCo Menagerie (franka_fr3), which derives from Franka Robotics'
+    franka_description. Licensed under the Apache License 2.0; full text in
+    site/public/arms/licenses/franka_fr3.Apache-2.0.txt.
+    Modifications (site/scripts/bake-arms.py): the visual meshes are put in one fixed pose, merged by material,
+    converted to millimetres, written as GLB and compressed.
+
+site/public/arms/ur5e.glb
+    Baked from the UR5e model of MuJoCo Menagerie (universal_robots_ur5e), which derives from the Universal Robots
+    ROS description. Copyright 2018 ROS Industrial Consortium, licensed under the BSD 3-Clause License; full text
+    in site/public/arms/licenses/ur5e.BSD-3-Clause.txt.
+    Modifications: as for the Franka FR3.
+
+site/public/arms/rebot_rs.glb
+    Baked from the meshes of the reBot Arm B601-RS in Seeed-Projects/reBot-DevArm (Rebot_Arm_description/RS).
+    Copyright Seeed Studio, licensed under the CERN Open Hardware Licence Version 2 - Weakly Reciprocal
+    (CERN-OHL-W-2.0); full text in site/public/arms/licenses/rebot_rs.CERN-OHL-W-2.0.txt.
+    Modifications: as for the Franka FR3; in addition the gripper and the gripper connector are left out and the
+    meshes are reduced to about 320 000 triangles.
+
+site/public/arms/unitree_g1.glb
+    Baked from the Unitree G1 model of MuJoCo Menagerie (unitree_g1), which derives from Unitree's
+    unitree_ros g1_description. Copyright 2016-2023 HangZhou YuShu TECHNOLOGY CO.,LTD. ("Unitree Robotics"),
+    licensed under the BSD 3-Clause License; full text in site/public/arms/licenses/unitree_g1.BSD-3-Clause.txt.
+    Modifications: as for the Franka FR3; in addition the right rubber hand is left out and the meshes are
+    reduced to about 300 000 triangles.
+
+site/scripts/rebot_no_tool.xml
+    A MuJoCo model of the reBot Arm B601-RS without gripper, gripper connector and tool, generated from the URDF of
+    the same repository (same copyright and licence). It is the input of site/scripts/bake-arms.py for that arm
+    and loads the meshes of that repository, which are not included here.
+
+Third-party material that is downloaded, not included
+-----------------------------------------------------
+
+sim/assets/meshes/b601_rs_official/ (the meshes of the arm for the twin scene, sim/twin.py)
+    Not redistributed here. sim/fetch_arm_meshes.py downloads them, unmodified, from Seeed-Projects/reBot-DevArm
+    (Rebot_Arm_description/RS/meshes) at commit e0a06261f0c38a42e044821476b4ad664cb289ed, with that repository's
+    LICENSE, and checks them against the SHA256SUMS file kept in this repository. Copyright Seeed Studio, licensed
+    under the CERN Open Hardware Licence Version 2 - Weakly Reciprocal (CERN-OHL-W-2.0).
+
+Meshes designed for this project
+--------------------------------
+
+hardware/assets/fusion_ref/SlideLock_Connector_local.stl
+    The slide-lock MagSafe phone connector (the part `holder` of the configs).
+
+hardware/assets/fusion_ref/RobotTool_fusionworld.stl
+    A reference export of the real tool as it was modelled by hand (the entry `references` of the configs).
+
+Both files are original designs by the author of asFinger, exported from the author's own Autodesk Fusion
+designs. They contain no third-party content and are covered by the licence of this repository (MIT, see
+LICENSE).
+
+Numbers taken from published documents
+--------------------------------------
+
+The iPhone dimensions and lens positions in hardware/configs/ are taken from Apple's dimensional drawings for
+accessory makers. The drawings themselves are not part of this repository.
+
+The flange hole patterns in site/src/data/ are taken from the manufacturers' datasheets and from ISO 9409-1.
+The sources are named beside the data.
+
+The simplified shapes of the reBot gripper connector (parts A and B) in hardware/configs/ follow the dimensions
+of the official STEP files in Seeed-Projects/reBot-DevArm (CERN-OHL-W-2.0); the files themselves are not
+included.
+
+Software bundled into the built website
+---------------------------------------
+
+`npm run build` in site/ copies or bundles these packages into the published site. They are not stored in this
+repository; each keeps its own licence, which is in its package under site/node_modules after `npm ci`.
+
+    Pyodide (with CPython)      Mozilla Public License 2.0 (CPython: PSF License)
+    manifold-3d                 Apache License 2.0
+    three.js                    MIT License
+    React                       MIT License
+    Astro, Starlight            MIT License
+
+The HTML preview that the generator writes (preview.html) loads three.js from a public CDN when it is opened.
+
+Trademarks
+----------
+
+asFinger is an independent project. It is not affiliated with, and not endorsed by, Apple, Seeed Studio,
+Franka Robotics, Universal Robots or Unitree Robotics. iPhone and MagSafe are trademarks of Apple Inc.
+
+
+The runtime retrieves Galaxea LEMO meshes and its URDF from the publisher and builds the jaw and camera collision hulls locally. The G1 wrist inertia reference is data/train-student/data/robot_assets/g1/g1_29dof.urdf in PRISM.
+https://huggingface.co/datasets/Amazon-FAR/far-prism-data/tree/4240492ccc6bde73c3c4e3009ab3de4859bdbdf7
