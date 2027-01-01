@@ -1,0 +1,19 @@
+# Week 2 · From motion to momentum
+
+[All experiments](../README.md) · [Class guide](../../SYLLABUS.md) · [First run](../../GETTING_STARTED.md)
+
+| Class | Lab | Experiment in Colab | Configuration | Study | Files |
+|---|---|---|---|---|---|
+| 04 | 04A | [How far apart should the cameras be?](https://colab.research.google.com/github/asRoBallet/2027Spring/blob/main/notebooks/Week02/04a-two-camera.ipynb) | R02 | Principal | [Code](../Week02/04a-two-camera.ipynb) · [Credits](../../credits/04a.txt) |
+| 04 | 04B | [Can a confident wrist estimate be wrong?](https://colab.research.google.com/github/asRoBallet/2027Spring/blob/main/notebooks/Week02/04b-pose-visibility.ipynb) | R02, R08 | Principal | [Code](../Week02/04b-pose-visibility.ipynb) · [Credits](../../credits/04b.txt) |
+| 04 | 04C | [What can a phone tell us about a moving camera?](https://colab.research.google.com/github/asRoBallet/2027Spring/blob/main/notebooks/Week02/04c-phone-measurements.ipynb) | R02 | Supporting | [Code](../Week02/04c-phone-measurements.ipynb) · [Credits](../../credits/04c.txt) |
+| 04 | 04D | [Can an old phone reading steer a new reach?](https://colab.research.google.com/github/asRoBallet/2027Spring/blob/main/notebooks/Week02/04d-delayed-phone.ipynb) | R08 | Supporting | [Code](../Week02/04d-delayed-phone.ipynb) · [Credits](../../credits/04d.txt) |
+| 04 | 04E | [Can camera geometry recover a missing timestamp?](https://colab.research.google.com/github/asRoBallet/2027Spring/blob/main/notebooks/Week02/04e-match-the-clocks.ipynb) | R08 | Supporting | [Code](../Week02/04e-match-the-clocks.ipynb) · [Credits](../../credits/04e.txt) |
+| 05 | 05A | [Which part of the reach should match?](https://colab.research.google.com/github/asRoBallet/2027Spring/blob/main/notebooks/Week02/05a-motion-map.ipynb) | R03, R07, R08 | Principal | [Code](../Week02/05a-motion-map.ipynb) · [Credits](../../credits/05a.txt) |
+| 05 | 05B | [Does the gripper follow the board?](https://colab.research.google.com/github/asRoBallet/2027Spring/blob/main/notebooks/Week02/05b-contact-map.ipynb) | R07, R08 | Principal | [Code](../Week02/05b-contact-map.ipynb) · [Credits](../../credits/05b.txt) |
+| 05 | 05C | [Can a clear path carry a real load?](https://colab.research.google.com/github/asRoBallet/2027Spring/blob/main/notebooks/Week02/05c-clearance-and-lift.ipynb) | R07, R08 | Supporting | [Code](../Week02/05c-clearance-and-lift.ipynb) · [Credits](../../credits/05c.txt) |
+| 05 | 05D | [Can the hand turn a carton and leave it standing?](https://colab.research.google.com/github/asRoBallet/2027Spring/blob/main/notebooks/Week02/05d-carton-transfer.ipynb) | R07 | Supporting | [Code](../Week02/05d-carton-transfer.ipynb) · [Credits](../../credits/05d.txt) |
+| 06 | 06A | [Do the two arms cancel?](https://colab.research.google.com/github/asRoBallet/2027Spring/blob/main/notebooks/Week02/06a-centroidal.ipynb) | R07, R08 | Principal | [Code](../Week02/06a-centroidal.ipynb) · [Credits](../../credits/06a.txt) |
+| 06 | 06B | [What changes when the clamp can turn?](https://colab.research.google.com/github/asRoBallet/2027Spring/blob/main/notebooks/Week02/06b-constrained-aba.ipynb) | R07, R08 | Principal | [Code](../Week02/06b-constrained-aba.ipynb) · [Credits](../../credits/06b.txt) |
+| 06 | 06C | [Can a second arm cancel the first?](https://colab.research.google.com/github/asRoBallet/2027Spring/blob/main/notebooks/Week02/06c-arm-cancellation.ipynb) | R07, R08 | Supporting | [Code](../Week02/06c-arm-cancellation.ipynb) · [Credits](../../credits/06c.txt) |
+| 06 | 06D | [Whose momentum does the carton change?](https://colab.research.google.com/github/asRoBallet/2027Spring/blob/main/notebooks/Week02/06d-loaded-momentum.ipynb) | R08 | Supporting | [Code](../Week02/06d-loaded-momentum.ipynb) · [Credits](../../credits/06d.txt) |
