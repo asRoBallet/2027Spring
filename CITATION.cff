@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the course and credit the original studies, models and datasets used in your work."
+title: "Humanoid Robotics with asRoBallet"
+type: software
+authors:
+  - name: "Design and Learning Research Group"
+version: "2027 Spring"
+repository-code: "https://github.com/asRoBallet/2027Spring"
+url: "https://courses.asimplemagic.com/asRoBallet/"
